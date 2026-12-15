@@ -430,22 +430,6 @@ object HCIconUtils {
                     R.drawable.hc_ic_gamepad_2
                 ),
                 HCImageVector(
-                    "hand_heart",
-                    "Hand Heart",
-                    "Love,Care,Support,Affection,Gesture",
-                    "art",
-                    "Art",
-                    R.drawable.hc_ic_hand_heart
-                ),
-                HCImageVector(
-                    "hand_helping",
-                    "Hand Helping",
-                    "Support,Assist,Aid,Charity,Gesture",
-                    "art",
-                    "Art",
-                    R.drawable.hc_ic_hand_helping
-                ),
-                HCImageVector(
                     "hand_metal",
                     "Hand Metal",
                     "Rock,Gesture,Sign,Music,Expression",
@@ -1850,6 +1834,14 @@ object HCIconUtils {
                     "health",
                     "Health",
                     R.drawable.hc_ic_hand_heart
+                ),
+                HCImageVector(
+                    "hand_helping",
+                    "Hand Helping",
+                    "Support,Assist,Aid,Charity,Gesture",
+                    "health",
+                    "Health",
+                    R.drawable.hc_ic_hand_helping
                 ),
                 HCImageVector(
                     "heart_filled",
