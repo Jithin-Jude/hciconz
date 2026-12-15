@@ -19,6 +19,5 @@ dependencyResolutionManagement {
     }
 }
 
-rootProject.name = "HabitCard"
-include(":app")
+rootProject.name = "HCiconz"
 include(":hciconz")

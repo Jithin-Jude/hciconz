@@ -46,4 +46,10 @@ import habit.tracker.hciconz.HCIconUtils.allHabitIconList
                 )
 ```
 
+### DEV commands:
+publishToMavenLocal:
+```agsl
+./gradlew :hciconz:clean :hciconz:publishToMavenLocal -Pversion=1.0.6
+```
+
 ### Suggestions for improvements are welcome
